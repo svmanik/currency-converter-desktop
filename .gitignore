@@ -1,0 +1,14 @@
+# Secrets
+config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# App cache
+rates_cache.json
+
+# Build files
+build/
+dist/
+*.spec
